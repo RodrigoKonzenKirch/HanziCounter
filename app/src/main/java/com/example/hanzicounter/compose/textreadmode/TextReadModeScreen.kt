@@ -40,7 +40,6 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.example.hanzicounter.R
 import com.example.hanzicounter.viewmodels.TextReadModeViewModel
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun TextReadModeScreen(
     onNavigateToTextWriteScreen: () -> Unit,
@@ -111,7 +110,6 @@ fun TextContent(text: AnnotatedString, fontSize: TextUnit, modifier: Modifier) {
     }
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun TextCounter(
     charsCountersPair: List<Pair<Char, Int>>,
